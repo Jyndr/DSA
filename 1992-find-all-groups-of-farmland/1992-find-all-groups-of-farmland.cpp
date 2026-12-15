@@ -1,13 +1,10 @@
 class Solution {
 public:
     void f(int nodei, int nodej, vector<vector<int>>& land,
-           vector<vector<int>>& vis, int& lrow, int& lcol, int& rrow, int& rcol,
-           int n, int m) {
+           vector<vector<int>>& vis, int& r2, int& c2, int n, int m) {
         vis[nodei][nodej] = 1;
-        lrow = min(lrow, nodei);
-        lcol = min(lcol, nodej);
-        rrow = max(rrow, nodei);
-        rcol = max(rcol, nodej);
+        r2 = max(r2, nodei);
+        c2 = max(c2, nodej);
 
         int delr[4] = {-1, 1, 0, 0};
         int delc[4] = {0, 0, -1, 1};
@@ -17,7 +14,7 @@ public:
             int newc = nodej + delc[i];
             if (newr < n && newc < m && newr >= 0 && newc >= 0 &&
                 vis[newr][newc] == 0 && land[newr][newc] == 1) {
-                f(newr, newc, land, vis, lrow, lcol, rrow, rcol, n, m);
+                f(newr, newc, land, vis, r2, c2, n, m);
             }
         }
         return;
@@ -32,10 +29,9 @@ public:
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < m; j++) {
                 if (land[i][j] == 1 && vis[i][j] == 0) {
-                    int r1 = INT_MAX, c1 = INT_MAX;
                     int r2 = INT_MIN, c2 = INT_MIN;
-                    f(i, j, land, vis, r1, c1, r2, c2, n, m);
-                    ans.push_back({r1, c1, r2, c2});
+                    f(i, j, land, vis, r2, c2, n, m);
+                    ans.push_back({i, j, r2, c2});
                 }
             }
         }
