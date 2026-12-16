@@ -79,6 +79,7 @@ Daily LeetCode solutions | DSA practice | Medium to Advanced problems
 | [3699-number-of-zigzag-arrays-i](https://github.com/Jyndr/DSA/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Jyndr/DSA/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/Jyndr/DSA/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Jyndr/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Jyndr/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/Jyndr/DSA/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 ## Hash Table
@@ -266,6 +267,7 @@ Daily LeetCode solutions | DSA practice | Medium to Advanced problems
 | [3731-find-missing-elements](https://github.com/Jyndr/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jyndr/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Jyndr/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Jyndr/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Jyndr/DSA/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Jyndr/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Jyndr/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
